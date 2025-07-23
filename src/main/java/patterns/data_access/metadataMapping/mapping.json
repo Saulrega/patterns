@@ -1,0 +1,10 @@
+{
+  "Cliente": {
+    "table": "clientes",
+    "columns": {
+      "id": "id",
+      "nombre": "nombre_cliente",
+      "correo": "correo_electronico"
+    }
+  }
+}
