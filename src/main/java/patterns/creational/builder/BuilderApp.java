@@ -17,7 +17,7 @@ import static patterns.creational.builder.QueryBuilder.Directions.DESC;
  *
  */
 
-public class Builder {
+public class BuilderApp {
     public static void main(String[] args) {
         Computer basicComputer = new ComputerBuilder()
                 .setCPU("Intel Core 2")
